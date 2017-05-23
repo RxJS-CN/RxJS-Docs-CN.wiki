@@ -1,6 +1,6 @@
 ### 专有名词翻译规则
 
-  * 像 Observer、Subscriber、Operators 这样，对译文已经有广泛共识的名词建议不翻译，避免翻译出的中文全是英文单词，影响阅读的流畅性。
+  * 像 Observer、Subscriber、Operators 这样，对译文已经有广泛共识的名词建议翻译，避免翻译出的中文全是英文单词，影响阅读的流畅性。
   * 像 Observable、Subject 这样，对译文无法达成广泛共识或无法准确的用译文表达的名词建议保留原文，避免影响原文含义。
   * 像 Subscription 这样，虽然对译文可以达成广泛共识，但由于中文词语表达的多样性，建议保留原文，具体可参考这个 [issues](https://github.com/RxJS-CN/RxJS-Docs-CN/issues/1)。
 
