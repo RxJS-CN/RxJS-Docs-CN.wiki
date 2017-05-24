@@ -68,7 +68,7 @@
 |lift|实例||||
 |map|实例||||
 |mapTo|实例||||
-|materialize|实例||||
+|materialize|实例|SangKa|moreJs|已分配|
 |max|实例||||
 |merge|实例||||
 |mergeAll|实例||||
