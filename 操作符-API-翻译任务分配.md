@@ -45,11 +45,11 @@
 |defaultIfEmpty|实例|moreJs|SangKa|已分配|
 |delay|实例|moreJs|SangKa|已分配|
 |delayWhen|实例|moreJs|SangKa|已分配|
-|dematerialize|实例||||
-|distinct|实例||||
-|distinctUntilChanged|实例||||
-|distinctUntilKeyChanged|实例||||
-|do|实例||||
+|dematerialize|实例|SangKa|moreJs|已分配|
+|distinct|实例|SangKa|moreJs|已分配|
+|distinctUntilChanged|实例|SangKa|moreJs|已分配|
+|distinctUntilKeyChanged|实例|SangKa|moreJs|已分配|
+|do|实例|SangKa|moreJs|已分配|
 |elementAt|实例||||
 |every|实例||||
 |exhaust|实例||||
