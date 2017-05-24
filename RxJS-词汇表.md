@@ -15,7 +15,9 @@
 |Operator|操作符|翻译|
 |Subject|主体|保留原文|
 |Scheduler|调度器|翻译|
+|notification|通知|翻译|
 |emission|发送|翻译|
+
 
 ### 动词列表
 
