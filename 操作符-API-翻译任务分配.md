@@ -45,11 +45,11 @@
 |defaultIfEmpty|实例|moreJs|SangKa|已分配|
 |delay|实例|moreJs|SangKa|已分配|
 |delayWhen|实例|moreJs|SangKa|已分配|
-|dematerialize|实例|SangKa|moreJs|已分配|
-|distinct|实例|SangKa|moreJs|已分配|
-|distinctUntilChanged|实例|SangKa|moreJs|已分配|
-|distinctUntilKeyChanged|实例|SangKa|moreJs|已分配|
-|do|实例|SangKa|moreJs|已分配|
+|dematerialize|实例|SangKa|moreJs|已完成|
+|distinct|实例|SangKa|moreJs|已完成|
+|distinctUntilChanged|实例|SangKa|moreJs|已完成|
+|distinctUntilKeyChanged|实例|SangKa|moreJs|已完成|
+|do|实例|SangKa|moreJs|已完成|
 |elementAt|实例||||
 |every|实例||||
 |exhaust|实例||||
@@ -68,7 +68,7 @@
 |lift|实例||||
 |map|实例||||
 |mapTo|实例||||
-|materialize|实例|SangKa|moreJs|已分配|
+|materialize|实例|SangKa|moreJs|已完成|
 |max|实例||||
 |merge|实例||||
 |mergeAll|实例||||
