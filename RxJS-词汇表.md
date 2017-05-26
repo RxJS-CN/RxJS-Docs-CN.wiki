@@ -26,4 +26,5 @@
 |subscribe|订阅|翻译|
 |emit|发出|翻译|
 |concat|连接|翻译|
+|project|投射|翻译|
 
