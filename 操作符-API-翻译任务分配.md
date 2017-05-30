@@ -75,11 +75,11 @@
 |mergeScan|实例|SangKa|moreJs|已完成|
 |min|实例|SangKa|moreJs|已完成|
 |multicast|实例|SangKa|moreJs|已完成|
-|observeOn|实例||||
-|onErrorResumeNext|实例||||
-|pairwise|实例||||
-|partition|实例||||
-|pluck|实例||||
+|observeOn|实例|SangKa|moreJs|已分配|
+|onErrorResumeNext|实例|SangKa|moreJs|已分配|
+|pairwise|实例|SangKa|moreJs|已分配|
+|partition|实例|SangKa|moreJs|已分配|
+|pluck|实例|SangKa|moreJs|已分配|
 |publish|实例||||
 |publishBehavior|实例||||
 |publishLast|实例||||
