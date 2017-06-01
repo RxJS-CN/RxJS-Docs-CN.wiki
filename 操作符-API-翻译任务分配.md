@@ -118,10 +118,10 @@
 |timestamp|实例|SangKa|moreJs|已分配|
 |toArray|实例|SangKa|moreJs|已分配|
 |toPromise|实例|SangKa|moreJs|已分配|
-|window|实例||||
-|windowCount|实例||||
-|windowToggle|实例||||
-|windowWhen|实例||||
-|withLatestFrom|实例||||
-|zipAll|实例||||
-|zipProto|实例||||
+|window|实例|moreJs|SangKa|已分配|
+|windowCount|实例|moreJs|SangKa|已分配|
+|windowToggle|实例|moreJs|SangKa|已分配|
+|windowWhen|实例|moreJs|SangKa|已分配|
+|withLatestFrom|实例|moreJs|SangKa|已分配|
+|zipAll|实例|moreJs|SangKa|已分配|
+|zipProto|实例|moreJs|SangKa|已分配|
