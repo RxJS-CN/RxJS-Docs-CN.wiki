@@ -27,4 +27,5 @@
 |emit|发出|翻译|
 |concat|连接|翻译|
 |project|投射|翻译|
+|disposal|清理|翻译|
 
